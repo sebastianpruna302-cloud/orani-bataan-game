@@ -1,0 +1,9 @@
+unzip Orani_Bataan_Android_APK_Build.zip
+
+cp -a MyGame/. .
+
+rm -rf MyGame Orani_Bataan_Android_APK_Build.zip
+
+git add .
+git commit -m "Prepare Orani Bataan Android game"
+git push
